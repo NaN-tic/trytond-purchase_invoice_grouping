@@ -62,3 +62,16 @@ class PartyPurchaseInvoiceGroupingMethod(ModelSQL, CompanyValueMixin):
         Party = pool.get('party.party')
         field_name = 'purchase_invoice_grouping_method'
         return Party.fields_get([field_name])[field_name]['selection']
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.party:
+            parts.append(self.party.rec_name)
+        if self.purchase_invoice_grouping_method:
+            field = type(self).purchase_invoice_grouping_method
+            parts.append(field.translated().__get__(self, type(self)))
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('party.rec_name', *clause[1:])]
