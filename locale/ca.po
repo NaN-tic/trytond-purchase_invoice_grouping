@@ -52,3 +52,28 @@ msgstr "Estàndard"
 msgctxt "view:party.party:"
 msgid "Invoicing"
 msgstr "Facturació"
+
+msgctxt "field:party.party,group_by_warehouse:"
+msgid "Group by Warehouse"
+msgstr "Agrupa per magatzem"
+
+msgctxt "field:party.party,group_by_warehouses:"
+msgid "Purchased Invoice Group by Warehouse"
+msgstr "Agrupa les factures de compra per magatzem"
+
+msgctxt ""
+"field:party.party.purchase_invoice_grouping_method,group_by_warehouse:"
+msgid "Group by Warehouse"
+msgstr "Agrupa per magatzem"
+
+msgctxt "field:purchase.configuration,default_in_journal:"
+msgid "Default In Journal"
+msgstr "Diari d'entrada predeterminat"
+
+msgctxt "help:purchase.configuration,default_in_journal:"
+msgid "The default journal for purchase invoices."
+msgstr "El diari predeterminat per a les factures de compra."
+
+msgctxt "model:party.party.purchase_invoice_grouping_method,string:"
+msgid "Party Purchase Invoice Grouping Method"
+msgstr "Mètode d'agrupació de factures de compra de proveïdor"
